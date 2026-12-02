@@ -1,0 +1,610 @@
+{
+  "sun": [
+    {
+      "id": "sun-photo-1",
+      "nasaId": "GSFC_20171208_Archive_e001435",
+      "imageUrl": "/assets/photos/sun_1.jpg",
+      "title": {
+        "tr": "Güneş Patlaması ve Koronal Halkalar (SDO)",
+        "en": "Extreme UV Solar Flare & Coronal Loops (SDO)"
+      },
+      "caption": {
+        "tr": "NASA Solar Dynamics Observatory (SDO) tarafından aşırı morötesi dalga boyunda görüntülenen dev koronal kütle atımı ve manyetik plazma halkaları.",
+        "en": "Solar Dynamics Observatory extreme-ultraviolet capture showing magnetic coronal loops and an erupting solar prominence."
+      },
+      "mission": "NASA SDO / AIA",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001435",
+      "bytes": 194070,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001435/GSFC_20171208_Archive_e001435~medium.jpg"
+    },
+    {
+      "id": "sun-photo-2",
+      "nasaId": "GSFC_20171208_Archive_e000393",
+      "imageUrl": "/assets/photos/sun_2.jpg",
+      "title": {
+        "tr": "Aktif Güneş Bölgeleri Çoklu Dalga Boyu Görünümü",
+        "en": "Multi-Wavelength Active Solar Regions"
+      },
+      "caption": {
+        "tr": "Milyonlarca derece sıcaklıktaki korona plazmasının farklı demir iyonizasyon sıcaklıklarındaki birleşik görüntüsü.",
+        "en": "Composite multi-wavelength view revealing million-kelvin coronal plasma arches across active sunspot belts."
+      },
+      "mission": "NASA SDO",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000393",
+      "bytes": 358809,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000393/GSFC_20171208_Archive_e000393~medium.jpg"
+    }
+  ],
+  "mercury": [
+    {
+      "id": "mercury-photo-1",
+      "nasaId": "PIA16853",
+      "imageUrl": "/assets/photos/mercury_1.jpg",
+      "title": {
+        "tr": "MESSENGER Küresel Renk Mozaiği",
+        "en": "MESSENGER Global Color-Enhanced View"
+      },
+      "caption": {
+        "tr": "NASA MESSENGER uzay aracının geniş açılı kamerasıyla oluşturulan, yüzeydeki kimyasal ve mineralojik yaş farklarını ortaya çıkaran küresel görünüm.",
+        "en": "NASA MESSENGER wide-angle camera view accentuating subtle mineralogical and crater-ray age differences across Mercury."
+      },
+      "mission": "NASA MESSENGER",
+      "dateCreated": "2013-02-18",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA16853",
+      "bytes": 28534,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA16853/PIA16853~small.jpg"
+    },
+    {
+      "id": "mercury-photo-2",
+      "nasaId": "PIA19411",
+      "imageUrl": "/assets/photos/mercury_2.jpg",
+      "title": {
+        "tr": "Merkür Kraterleri ve Tektonik Uçurumlar",
+        "en": "Cratered Plains & Lobate Scarps of Mercury"
+      },
+      "caption": {
+        "tr": "Merkür’ün demir çekirdeğinin soğuyup büzülmesiyle kabukta oluşan fay sırtları ve parlak ışınlı çarpma kraterleri.",
+        "en": "Impact craters with bright ejecta rays alongside tectonic scarps formed as Mercury’s giant iron core cooled and contracted."
+      },
+      "mission": "NASA MESSENGER",
+      "dateCreated": "2015-04-16",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA19411",
+      "bytes": 198016,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA19411/PIA19411~medium.jpg"
+    }
+  ],
+  "venus": [
+    {
+      "id": "venus-photo-1",
+      "nasaId": "PIA23791",
+      "imageUrl": "/assets/photos/venus_1.jpg",
+      "title": {
+        "tr": "Mariner 10 Yeniden İşlenmiş Venüs Bulutları",
+        "en": "Mariner 10 Reprocessed Sulfuric Cloud Deck"
+      },
+      "caption": {
+        "tr": "NASA Mariner 10 verilerinin modern görüntü işleme ile birleştirilmiş gerçekçi görünümü; kalın sülfürik asit bulut kuşaklarını gösterir.",
+        "en": "Modern reprocessing of Mariner 10 imagery revealing thick, super-rotating sulfuric acid cloud decks shrouding Venus."
+      },
+      "mission": "NASA Mariner 10 / JPL",
+      "dateCreated": "2020-06-08",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA23791",
+      "bytes": 13658,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA23791/PIA23791~small.jpg"
+    },
+    {
+      "id": "venus-photo-2",
+      "nasaId": "PIA00104",
+      "imageUrl": "/assets/photos/venus_2.jpg",
+      "title": {
+        "tr": "Magellan Radar Haritası (Bulutların Altındaki Yüzey)",
+        "en": "Magellan Synthetic Aperture Radar Global View"
+      },
+      "caption": {
+        "tr": "Bulutları delen radar dalgalarıyla elde edilen Venüs yüzeyi; volkanik ovaları ve tektonik yaylaları gösterir (sahte renk radar kodlaması).",
+        "en": "Cloud-penetrating synthetic aperture radar mosaic revealing Venus’s volcanic plains, coronae, and highland plateaus."
+      },
+      "mission": "NASA Magellan",
+      "dateCreated": "1996-11-12",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA00104",
+      "bytes": 206003,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA00104/PIA00104~medium.jpg"
+    }
+  ],
+  "earth": [
+    {
+      "id": "earth-photo-1",
+      "nasaId": "as17-148-22727",
+      "imageUrl": "/assets/photos/earth_1.jpg",
+      "title": {
+        "tr": "“Mavi Bilye” (The Blue Marble — Apollo 17, 1972)",
+        "en": "“The Blue Marble” — Apollo 17 (1972)"
+      },
+      "caption": {
+        "tr": "Apollo 17 mürettebatının Ay’a giderken ~29.000 km uzaklıktan çektiği, Afrika, Arap Yarımadası ve Antarktika buzullarını gösteren tarihin en ikonik Dünya fotoğrafı.",
+        "en": "Captured by the Apollo 17 crew ~29,000 km from Earth, showcasing Africa, the Arabian Peninsula, and the Antarctic ice cap."
+      },
+      "mission": "NASA Apollo 17",
+      "dateCreated": "1972-12-07",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/as17-148-22727",
+      "bytes": 181294,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg"
+    },
+    {
+      "id": "earth-photo-2",
+      "nasaId": "as08-14-2383",
+      "imageUrl": "/assets/photos/earth_2.jpg",
+      "title": {
+        "tr": "“Dünya’nın Doğuşu” (Earthrise — Apollo 8, 1968)",
+        "en": "“Earthrise” over the Lunar Horizon — Apollo 8 (1968)"
+      },
+      "caption": {
+        "tr": "İnsanlığın Ay yörüngesinden kendi gezegeninin kraterli Ay ufku üzerinde yükselişini ilk kez gördüğü tarihi kare.",
+        "en": "Bill Anders’s historic photograph of vibrant blue-and-white Earth rising above the barren lunar horizon."
+      },
+      "mission": "NASA Apollo 8",
+      "dateCreated": "1968-12-24",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/as08-14-2383",
+      "bytes": 67035,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/as08-14-2383/as08-14-2383~medium.jpg"
+    },
+    {
+      "id": "earth-photo-3",
+      "nasaId": "iss040e124583",
+      "imageUrl": "/assets/photos/earth_3.jpg",
+      "title": {
+        "tr": "UUİ’den Gece Şehir Işıkları ve Atmosfer Parlaması",
+        "en": "Night City Lights & Airglow from the ISS"
+      },
+      "caption": {
+        "tr": "Uluslararası Uzay İstasyonu’ndan (400 km irtifa) Dünya’nın ince atmosfer kalkanı (airglow) ve aydınlanmış yerleşim ağları.",
+        "en": "Viewed from low Earth orbit aboard the ISS, showing golden city corridors beneath Earth’s delicate upper-atmospheric airglow."
+      },
+      "mission": "ISS Crew Earth Observations",
+      "dateCreated": "2014-09-01",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/iss040e124583",
+      "bytes": 60583,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/iss040e124583/iss040e124583~medium.jpg"
+    }
+  ],
+  "moon": [
+    {
+      "id": "moon-photo-1",
+      "nasaId": "PIA00405",
+      "imageUrl": "/assets/photos/moon_1.jpg",
+      "title": {
+        "tr": "Ay Küresel Görünümü (Bazaltik Denizler ve Yaylalar)",
+        "en": "Lunar Nearside Maria & Cratered Highlands"
+      },
+      "caption": {
+        "tr": "Koyu renkli kadim volkanik bazalt ovaları (maria) ile parlak ışınlı Tycho ve Copernicus çarpma kraterleri.",
+        "en": "Dark basaltic lunar maria contrasting with bright anorthositic highlands and fresh rayed impact craters."
+      },
+      "mission": "NASA Galileo / LRO",
+      "dateCreated": "1998-06-08",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA00405",
+      "bytes": 201881,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA00405/PIA00405~medium.jpg"
+    },
+    {
+      "id": "moon-photo-2",
+      "nasaId": "as11-40-5875",
+      "imageUrl": "/assets/photos/moon_2.jpg",
+      "title": {
+        "tr": "Apollo 11 — Sessizlik Denizi (Mare Tranquillitatis, 1969)",
+        "en": "Apollo 11 on Mare Tranquillitatis (July 1969)"
+      },
+      "caption": {
+        "tr": "İnsanlığın Dünya dışında başka bir gök cisminin yüzeyinde yürüdüğü ilk görevden tarihi yüzey fotoğrafı.",
+        "en": "Surface photography from humanity’s first crewed lunar landing at Tranquility Base."
+      },
+      "mission": "NASA Apollo 11",
+      "dateCreated": "1969-07-20",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/as11-40-5875",
+      "bytes": 238465,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/as11-40-5875/as11-40-5875~medium.jpg"
+    }
+  ],
+  "mars": [
+    {
+      "id": "mars-photo-1",
+      "nasaId": "PIA00407",
+      "imageUrl": "/assets/photos/mars_1.jpg",
+      "title": {
+        "tr": "Valles Marineris Kanyonu ve Tharsis Volkanları",
+        "en": "Valles Marineris Hemisphere Mosaic (Viking Orbiter)"
+      },
+      "caption": {
+        "tr": "Mars ekvatorunu boydan boya kesen 4.000 km uzunluğundaki dev Valles Marineris kanyon sistemi ve batısındaki üç büyük kalkan volkanı.",
+        "en": "Global mosaic centered on the 4,000 km Valles Marineris canyon system and the towering Tharsis Montes shield volcanoes."
+      },
+      "mission": "NASA Viking Orbiter / USGS",
+      "dateCreated": "1998-06-08",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA00407",
+      "bytes": 185636,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA00407/PIA00407~medium.jpg"
+    },
+    {
+      "id": "mars-photo-2",
+      "nasaId": "PIA24428",
+      "imageUrl": "/assets/photos/mars_2.jpg",
+      "title": {
+        "tr": "Perseverance Gezgini Gözünden Jezero Krateri Yüzeyi",
+        "en": "Martian Surface at Jezero Crater (Perseverance)"
+      },
+      "caption": {
+        "tr": "Milyarlarca yıl önce bir nehir deltasına ve göle ev sahipliği yapan Jezero Krateri’ndeki tortul kayaçlar ve demir oksit kumulları.",
+        "en": "Iron-oxide regolith and ancient lakebed outcrops inside Jezero Crater imaged directly from the Martian surface."
+      },
+      "mission": "NASA Mars 2020 Perseverance",
+      "dateCreated": "2021-02-19",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA24428",
+      "bytes": 108720,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA24428/PIA24428~medium.jpg"
+    }
+  ],
+  "jupiter": [
+    {
+      "id": "jupiter-photo-1",
+      "nasaId": "PIA22946",
+      "imageUrl": "/assets/photos/jupiter_1.jpg",
+      "title": {
+        "tr": "Juno Kamerasından Jüpiter ve Büyük Kırmızı Leke",
+        "en": "Jupiter’s Turbulent Belts & Great Red Spot (JunoCam)"
+      },
+      "caption": {
+        "tr": "NASA Juno uzay aracının yakın geçişinde görüntülenen Dünya’dan büyük antisiklonik fırtına Büyük Kırmızı Leke ve girdaplı amonyak bulut kuşakları.",
+        "en": "JunoCam portrait capturing intricate eddies swirling around the Great Red Spot and Jupiter’s southern cloud belts."
+      },
+      "mission": "NASA Juno / SwRI / MSSS",
+      "dateCreated": "2019-03-21",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA22946",
+      "bytes": 92531,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA22946/PIA22946~medium.jpg"
+    },
+    {
+      "id": "jupiter-photo-2",
+      "nasaId": "PIA02879",
+      "imageUrl": "/assets/photos/jupiter_2.jpg",
+      "title": {
+        "tr": "Cassini Gözünden Jüpiter ve Europa’nın Gölgesi",
+        "en": "Cassini Portrait of Jupiter with Europa’s Transit"
+      },
+      "caption": {
+        "tr": "Satürn’e giderken Jüpiter’in yanından geçen Cassini aracının kaydettiği en yüksek çözünürlüklü gerçek renkli Jüpiter portrelerinden biri.",
+        "en": "True-color Cassini imaging of Jupiter showing zonal jet streams and the crisp shadow of icy moon Europa."
+      },
+      "mission": "NASA Cassini / JPL / SSI",
+      "dateCreated": "2001-01-23",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA02879",
+      "bytes": 20964,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA02879/PIA02879~small.jpg"
+    }
+  ],
+  "saturn": [
+    {
+      "id": "saturn-photo-1",
+      "nasaId": "PIA11141",
+      "imageUrl": "/assets/photos/saturn_1.jpg",
+      "title": {
+        "tr": "Cassini Doğal Renkli Satürn ve Halka Sistemi",
+        "en": "Natural-Color Portrait of Saturn & Its Rings (Cassini)"
+      },
+      "caption": {
+        "tr": "Cassini geniş açılı kamerasıyla çekilen 60’tan fazla karenin birleştirilmesiyle oluşturulan doğal renkli Satürn, Cassini Boşluğu ve halka gölgeleri.",
+        "en": "Sweeping natural-color Cassini mosaic displaying Saturn’s golden hemispheres, crystalline rings, and ring shadows."
+      },
+      "mission": "NASA / JPL / Space Science Institute",
+      "dateCreated": "2008-12-30",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA11141",
+      "bytes": 29515,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA11141/PIA11141~medium.jpg"
+    },
+    {
+      "id": "saturn-photo-2",
+      "nasaId": "PIA17172",
+      "imageUrl": "/assets/photos/saturn_2.jpg",
+      "title": {
+        "tr": "Güneş Tutulmasında Arkadan Aydınlanan Satürn Halkaları",
+        "en": "Backlit Rings of Saturn (“The Day the Earth Smiled”)"
+      },
+      "caption": {
+        "tr": "Satürn Güneş’i perdelediğinde arkadan aydınlanan mikroskobik buz halkaları; sağ alt halkaların ardında Dünya soluk mavi bir nokta olarak yer alır.",
+        "en": "With the Sun eclipsed behind Saturn, forward-scattered sunlight illuminates dusty outer rings—with Earth visible as a pale blue speck."
+      },
+      "mission": "NASA / ESA / ASI Cassini",
+      "dateCreated": "2013-11-12",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA17172",
+      "bytes": 30254,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA17172/PIA17172~medium.jpg"
+    }
+  ],
+  "uranus": [
+    {
+      "id": "uranus-photo-1",
+      "nasaId": "PIA18182",
+      "imageUrl": "/assets/photos/uranus_1.jpg",
+      "title": {
+        "tr": "Voyager 2 Gerçek Renkli Uranüs Portresi (1986)",
+        "en": "Voyager 2 True-Color Portrait of Uranus (1986)"
+      },
+      "caption": {
+        "tr": "Ocak 1986’da Uranüs’ün yanından geçen tek uzay aracı Voyager 2’nin metanca zengin soluk camgöbeği atmosfer görüntüsü.",
+        "en": "Captured during Voyager 2’s historic January 1986 flyby, showing Uranus’s serene cyan methane-hydrogen atmosphere."
+      },
+      "mission": "NASA Voyager 2 / JPL",
+      "dateCreated": "1986-12-18",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA18182",
+      "bytes": 48834,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~medium.jpg"
+    }
+  ],
+  "neptune": [
+    {
+      "id": "neptune-photo-1",
+      "nasaId": "PIA01492",
+      "imageUrl": "/assets/photos/neptune_1.jpg",
+      "title": {
+        "tr": "Voyager 2 Gözünden Neptün ve Büyük Karanlık Leke (1989)",
+        "en": "Voyager 2 Full-Disk View of Neptune (August 1989)"
+      },
+      "caption": {
+        "tr": "Voyager 2’nin Neptün yakın geçişinde kaydettiği, Büyük Karanlık Leke fırtınasını ve beyaz yüksek irtifa metan buzu bulutlarını gösteren ikonik kare.",
+        "en": "Voyager 2 portrait capturing the Great Dark Spot vortex accompanied by bright white methane-ice cirrus clouds."
+      },
+      "mission": "NASA Voyager 2 / JPL",
+      "dateCreated": "1998-10-30",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA01492",
+      "bytes": 95111,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA01492/PIA01492~medium.jpg"
+    }
+  ],
+  "io": [
+    {
+      "id": "io-photo-1",
+      "nasaId": "PIA02308",
+      "imageUrl": "/assets/photos/io_1.jpg",
+      "title": {
+        "tr": "Galileo Uzay Aracından Volkanik Io (Gerçek Renk)",
+        "en": "True-Color Global View of Volcanic Io (Galileo)"
+      },
+      "caption": {
+        "tr": "Yüzlerce aktif yanardağın püskürttüğü kükürt ve silikat birikintileriyle kaplı, çarpma kratersiz genç yüzey.",
+        "en": "Galileo spacecraft global mosaic showing Io’s sulfur-painted volcanic plains and dark silicate calderas."
+      },
+      "mission": "NASA Galileo / JPL / U. Arizona",
+      "dateCreated": "1999-08-27",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA02308",
+      "bytes": 173825,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA02308/PIA02308~medium.jpg"
+    }
+  ],
+  "europa": [
+    {
+      "id": "europa-photo-1",
+      "nasaId": "PIA19048",
+      "imageUrl": "/assets/photos/europa_1.jpg",
+      "title": {
+        "tr": "Yeniden İşlenmiş Yüksek Çözünürlüklü Europa Buz Kabuğu",
+        "en": "Remastered Galileo View of Europa’s Fractured Ice Shell"
+      },
+      "caption": {
+        "tr": "Yeraltındaki dev tuzlu su okyanusunun gelgit hareketleriyle kırılıp yeniden donan su buzu kabuğu ve kızıl-kahverengi tuzlu çatlak ağları (lineae).",
+        "en": "Modern remaster of Galileo imagery showcasing tectonic lineae crisscrossing Europa’s water-ice shell above its global ocean."
+      },
+      "mission": "NASA Galileo / JPL-Caltech / SETI",
+      "dateCreated": "2014-11-21",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA19048",
+      "bytes": 128699,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA19048/PIA19048~medium.jpg"
+    }
+  ],
+  "ganymede": [
+    {
+      "id": "ganymede-photo-1",
+      "nasaId": "PIA00716",
+      "imageUrl": "/assets/photos/ganymede_1.jpg",
+      "title": {
+        "tr": "Güneş Sistemi’nin En Büyük Uydusu Ganymede",
+        "en": "Global Portrait of Giant Moon Ganymede"
+      },
+      "caption": {
+        "tr": "Koyu renkli yaşlı kraterli bölgeler ile tektonik gerilmeyle oluşmuş açık renkli oluklu buz arazilerinin (sulci) yan yana görünümü.",
+        "en": "Contrasting ancient dark cratered regions (Galileo Regio) with younger, brighter grooved water-ice terrain."
+      },
+      "mission": "NASA Galileo / Juno",
+      "dateCreated": "1998-08-03",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA00716",
+      "bytes": 34372,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA00716/PIA00716~small.jpg"
+    }
+  ],
+  "callisto": [
+    {
+      "id": "callisto-photo-1",
+      "nasaId": "PIA03456",
+      "imageUrl": "/assets/photos/callisto_1.jpg",
+      "title": {
+        "tr": "Callisto’nun Antik Kraterli Buz-Kayaç Yüzeyi",
+        "en": "Heavily Cratered Surface of Callisto (Galileo)"
+      },
+      "caption": {
+        "tr": "Koyu toz örtüsünü delerek alttaki temiz beyaz su buzunu açığa çıkaran binlerce parlak çarpma krateri.",
+        "en": "Full-disk Galileo mosaic gleaming with bright water-ice impact scars excavated across Callisto’s ancient dark regolith."
+      },
+      "mission": "NASA Galileo / JPL / DLR",
+      "dateCreated": "2001-08-22",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA03456",
+      "bytes": 55490,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA03456/PIA03456~small.jpg"
+    }
+  ],
+  "titan": [
+    {
+      "id": "titan-photo-1",
+      "nasaId": "PIA14922",
+      "imageUrl": "/assets/photos/titan_1.jpg",
+      "title": {
+        "tr": "Cassini Gözünden Titan’ın Altın Rengi Atmosfer Pusu",
+        "en": "Titan’s Golden Photochemical Haze & Detached Layer"
+      },
+      "caption": {
+        "tr": "Yoğun azot-metan atmosferini saran turuncu organik pus örtüsü ve üst stratosferdeki ince mavi ayrık pus katmanı.",
+        "en": "Natural-color Cassini view showing Titan’s opaque orange organic haze and delicate bluish upper-atmospheric hood."
+      },
+      "mission": "NASA / JPL-Caltech / SSI Cassini",
+      "dateCreated": "2012-08-29",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA14922",
+      "bytes": 58273,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA14922/PIA14922~medium.jpg"
+    },
+    {
+      "id": "titan-photo-2",
+      "nasaId": "PIA07232",
+      "imageUrl": "/assets/photos/titan_2.jpg",
+      "title": {
+        "tr": "Huygens Sondasından Titan Yüzeyi (İlk ve Tek İniş, 2005)",
+        "en": "Surface of Titan Imaged by ESA’s Huygens Probe (2005)"
+      },
+      "caption": {
+        "tr": "Dış Güneş Sistemi’nde bir gök cismine yapılan tek yüzey inişi; sıvı metan akıntılarıyla yuvarlaklaşmış kaya sertliğinde su buzu çakılları.",
+        "en": "Direct surface view from 1.4 billion km away showing rounded water-ice cobbles sculpted by liquid methane."
+      },
+      "mission": "ESA / NASA / ASI Huygens",
+      "dateCreated": "2005-01-15",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA07232",
+      "bytes": 18456,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA07232/PIA07232~thumb.jpg"
+    }
+  ],
+  "enceladus": [
+    {
+      "id": "enceladus-photo-1",
+      "nasaId": "PIA17202",
+      "imageUrl": "/assets/photos/enceladus_1.jpg",
+      "title": {
+        "tr": "Enceladus’un Güney Kutbu Kaplan Çizgileri ve Buz Kabuğu",
+        "en": "Enceladus & Its Tectonic “Tiger Stripes” (Cassini)"
+      },
+      "caption": {
+        "tr": "Güneş Sistemi’nin en parlak buz yüzeyi ve güney kutbunda yeraltı okyanusundan uzaya su gayzerleri püskürten mavi tonlu kırıklar.",
+        "en": "Dazzling fresh water-ice shell lacerated near the south pole by warm, plume-venting fractures."
+      },
+      "mission": "NASA / JPL-Caltech / SSI Cassini",
+      "dateCreated": "2015-10-30",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA17202",
+      "bytes": 39811,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA17202/PIA17202~small.jpg"
+    },
+    {
+      "id": "enceladus-photo-2",
+      "nasaId": "PIA11688",
+      "imageUrl": "/assets/photos/enceladus_2.jpg",
+      "title": {
+        "tr": "Uzaya Fışkıran Enceladus Okyanus Gayzerleri",
+        "en": "Cryovolcanic Ocean Jets Erupting into Space"
+      },
+      "caption": {
+        "tr": "Cassini dar açılı kamerasıyla arkadan aydınlatmada görüntülenen, yeraltı tuzlu okyanusundan yükselen su buharı ve buz kristali sütunları.",
+        "en": "Dramatic backlit Cassini capture of supersonic water-ice jets spraying from Enceladus’s subsurface ocean."
+      },
+      "mission": "NASA Cassini",
+      "dateCreated": "2010-02-23",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA11688",
+      "bytes": 10991,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA11688/PIA11688~small.jpg"
+    }
+  ],
+  "triton": [
+    {
+      "id": "triton-photo-1",
+      "nasaId": "PIA00317",
+      "imageUrl": "/assets/photos/triton_1.jpg",
+      "title": {
+        "tr": "Voyager 2 Küresel Triton Mozaiği (1989)",
+        "en": "Voyager 2 Global Color Mosaic of Triton (1989)"
+      },
+      "caption": {
+        "tr": "Pembe tonlu donmuş azot güney kutup başlığı, koyu gayzer rüzgâr izleri ve benzersiz “kavun kabuğu” (cantaloupe) tektonik arazisi.",
+        "en": "High-resolution Voyager 2 mosaic revealing Triton’s pinkish nitrogen frost cap, dark plume streaks, and cantaloupe terrain."
+      },
+      "mission": "NASA Voyager 2 / JPL / USGS",
+      "dateCreated": "1998-06-04",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA00317",
+      "bytes": 184393,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA00317/PIA00317~medium.jpg"
+    }
+  ],
+  "ceres": [
+    {
+      "id": "ceres-photo-1",
+      "nasaId": "PIA20350",
+      "imageUrl": "/assets/photos/ceres_1.jpg",
+      "title": {
+        "tr": "Dawn Uzay Aracından Ceres ve Parlak Tuz Kubbeleri",
+        "en": "Dwarf Planet Ceres & Occator Bright Faculae (Dawn)"
+      },
+      "caption": {
+        "tr": "Asteroit Kuşağı’nın tek cüce gezegeni Ceres ve Occator Krateri içindeki parlak sodyum karbonat tuz birikintileri.",
+        "en": "Global Dawn portrait of Ceres highlighting bright sodium-carbonate evaporite deposits inside Occator Crater."
+      },
+      "mission": "NASA Dawn / JPL-Caltech / UCLA / MPS",
+      "dateCreated": "2016-03-22",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA20350",
+      "bytes": 174006,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA20350/PIA20350~medium.jpg"
+    }
+  ],
+  "pluto": [
+    {
+      "id": "pluto-photo-1",
+      "nasaId": "PIA19952",
+      "imageUrl": "/assets/photos/pluto_1.jpg",
+      "title": {
+        "tr": "New Horizons Yüksek Çözünürlüklü Plüton Portresi (2015)",
+        "en": "New Horizons Global Portrait of Pluto & Tombaugh Regio"
+      },
+      "caption": {
+        "tr": "14 Temmuz 2015 yakın geçişinde görüntülenen kalp biçimli dev azot buzulu Sputnik Planitia, su buzu dağları ve koyu kızıl Cthulhu Macula.",
+        "en": "Historic July 2015 flyby portrait revealing the convecting nitrogen-ice heart of Sputnik Planitia and dark tholin terrains."
+      },
+      "mission": "NASA / JHUAPL / SwRI New Horizons",
+      "dateCreated": "2015-09-24",
+      "credit": "NASA / Public Domain (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA19952",
+      "bytes": 194616,
+      "downloadedFrom": "https://images-assets.nasa.gov/image/PIA19952/PIA19952~medium.jpg"
+    }
+  ]
+}

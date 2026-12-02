@@ -1,0 +1,116 @@
+{
+  "voyager-heliosphere": [
+    {
+      "id": "voyager-heliosphere-photo-1",
+      "nasaId": "PIA17460",
+      "imageUrl": "/assets/photos/discoveries/voyager-heliosphere_1.jpg",
+      "nasaTitle": "Moving into Interstellar Space Artist Concept",
+      "mission": "JPL",
+      "dateCreated": "2013-09-12",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA17460"
+    },
+    {
+      "id": "voyager-heliosphere-photo-2",
+      "nasaId": "PIA21741",
+      "imageUrl": "/assets/photos/discoveries/voyager-heliosphere_2.jpg",
+      "nasaTitle": "Voyager: Preparing the Golden Record",
+      "mission": "JPL",
+      "dateCreated": "2017-07-05",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA21741"
+    }
+  ],
+  "betelgeuse": [
+    {
+      "id": "betelgeuse-photo-1",
+      "nasaId": "PIA16680",
+      "imageUrl": "/assets/photos/discoveries/betelgeuse_1.jpg",
+      "nasaTitle": "Betelgeuse Enigmatic Environment",
+      "mission": "JPL",
+      "dateCreated": "2013-01-22",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA16680"
+    }
+  ],
+  "trappist-1": [
+    {
+      "id": "trappist-1-photo-1",
+      "nasaId": "PIA21422",
+      "imageUrl": "/assets/photos/discoveries/trappist-1_1.jpg",
+      "nasaTitle": "TRAPPIST-1 Planet Lineup",
+      "mission": "JPL",
+      "dateCreated": "2017-02-22",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA21422"
+    },
+    {
+      "id": "trappist-1-photo-2",
+      "nasaId": "PIA22094",
+      "imageUrl": "/assets/photos/discoveries/trappist-1_2.jpg",
+      "nasaTitle": "TRAPPIST-1 Planet Lineup - Updated Feb. 2018",
+      "mission": "JPL",
+      "dateCreated": "2018-02-05",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA22094"
+    }
+  ],
+  "kilonova-gw170817": [
+    {
+      "id": "kilonova-gw170817-photo-1",
+      "nasaId": "PIA21910",
+      "imageUrl": "/assets/photos/discoveries/kilonova-gw170817_1.jpg",
+      "nasaTitle": "Spitzer Observes Neutron Star Collision",
+      "mission": "JPL",
+      "dateCreated": "2017-10-16",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA21910"
+    }
+  ],
+  "quasar-lensing": [
+    {
+      "id": "quasar-lensing-photo-1",
+      "nasaId": "GSFC_20171208_Archive_e000791",
+      "imageUrl": "/assets/photos/discoveries/quasar-lensing_1.jpg",
+      "nasaTitle": "Hubble Sees A Smiling Lens",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000791"
+    }
+  ],
+  "antennae-galaxies": [
+    {
+      "id": "antennae-galaxies-photo-1",
+      "nasaId": "GSFC_20171208_Archive_e001327",
+      "imageUrl": "/assets/photos/discoveries/antennae-galaxies_1.jpg",
+      "nasaTitle": "NASA Hubble Sees Sparring Antennae Galaxies",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001327"
+    },
+    {
+      "id": "antennae-galaxies-photo-2",
+      "nasaId": "PIA04213",
+      "imageUrl": "/assets/photos/discoveries/antennae-galaxies_2.jpg",
+      "nasaTitle": "Edge-on Galaxy",
+      "mission": "JPL",
+      "dateCreated": "1999-12-30",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA04213"
+    }
+  ],
+  "cosmic-web": [
+    {
+      "id": "cosmic-web-photo-1",
+      "nasaId": "PIA17449",
+      "imageUrl": "/assets/photos/discoveries/cosmic-web_1.jpg",
+      "nasaTitle": "Planck and the Cosmic Microwave Background Artist Concept",
+      "mission": "JPL",
+      "dateCreated": "2013-10-23",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA17449"
+    }
+  ]
+}
