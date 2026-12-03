@@ -1,0 +1,209 @@
+{
+  "sgr-a-star": [],
+  "m87": [
+    {
+      "id": "m87-photo-1",
+      "nasaId": "PIA23122",
+      "imageUrl": "/assets/photos/deepsky/m87_1.jpg",
+      "nasaTitle": "Spitzer Captures Messier 87",
+      "mission": "JPL",
+      "dateCreated": "2019-04-25",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA23122"
+    }
+  ],
+  "cygnus-x1": [
+    {
+      "id": "cygnus-x1-photo-1",
+      "nasaId": "8003548",
+      "imageUrl": "/assets/photos/deepsky/cygnus-x1_1.jpg",
+      "nasaTitle": "High Energy Astronomy Observatory (HEAO)",
+      "mission": "MSFC",
+      "dateCreated": "1980-01-01",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/8003548"
+    }
+  ],
+  "pleiades": [
+    {
+      "id": "pleiades-photo-1",
+      "nasaId": "PIA14096",
+      "imageUrl": "/assets/photos/deepsky/pleiades_1.jpg",
+      "nasaTitle": "Star Cluster Overshadowed by Infrared Objects",
+      "mission": "JPL",
+      "dateCreated": "2011-05-23",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA14096"
+    },
+    {
+      "id": "pleiades-photo-2",
+      "nasaId": "PIA09263",
+      "imageUrl": "/assets/photos/deepsky/pleiades_2.jpg",
+      "nasaTitle": "The Seven Sisters Pose for Spitzer",
+      "mission": "JPL",
+      "dateCreated": "2007-04-16",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA09263"
+    }
+  ],
+  "omega-centauri": [
+    {
+      "id": "omega-centauri-photo-1",
+      "nasaId": "GSFC_20171208_Archive_e002105",
+      "imageUrl": "/assets/photos/deepsky/omega-centauri_1.jpg",
+      "nasaTitle": "NASA's Hubble Universe in 3-D",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002105"
+    }
+  ],
+  "m13": [],
+  "orion-nebula": [],
+  "crab-nebula": [
+    {
+      "id": "crab-nebula-photo-1",
+      "nasaId": "9905980",
+      "imageUrl": "/assets/photos/deepsky/crab-nebula_1.jpg",
+      "nasaTitle": "History of Chandra X-Ray Observatory",
+      "mission": "MSFC",
+      "dateCreated": "1999-09-01",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/9905980"
+    }
+  ],
+  "eagle-nebula": [
+    {
+      "id": "eagle-nebula-photo-1",
+      "nasaId": "PIA25433",
+      "imageUrl": "/assets/photos/deepsky/eagle-nebula_1.jpg",
+      "nasaTitle": "The Eagle Nebula Observed by WISE",
+      "mission": "JPL",
+      "dateCreated": "2022-11-11",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA25433"
+    },
+    {
+      "id": "eagle-nebula-photo-2",
+      "nasaId": "GSFC_20171208_Archive_e000842",
+      "imageUrl": "/assets/photos/deepsky/eagle-nebula_2.jpg",
+      "nasaTitle": "Hubble Goes High Def to Revisit the Iconic 'Pillars of Creation'",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000842"
+    }
+  ],
+  "carina-nebula": [
+    {
+      "id": "carina-nebula-photo-1",
+      "nasaId": "carina_nebula",
+      "imageUrl": "/assets/photos/deepsky/carina-nebula_1.jpg",
+      "nasaTitle": "James Webb Space Telescope NIRCam Image of the “Cosmic Cliffs” in Carina Nebula",
+      "mission": "STScI (Webb)",
+      "dateCreated": "2022-07-12",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/carina_nebula"
+    },
+    {
+      "id": "carina-nebula-photo-2",
+      "nasaId": "GSFC_20171208_Archive_e002076",
+      "imageUrl": "/assets/photos/deepsky/carina-nebula_2.jpg",
+      "nasaTitle": "Hubble Captures Spectacular \"Landscape\" in the Carina Nebula",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002076"
+    }
+  ],
+  "ring-nebula": [
+    {
+      "id": "ring-nebula-photo-1",
+      "nasaId": "NHQ202207120012",
+      "imageUrl": "/assets/photos/deepsky/ring-nebula_1.jpg",
+      "nasaTitle": "JWST’s First Full-Color Images",
+      "mission": "HQ",
+      "dateCreated": "2022-07-12",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/NHQ202207120012"
+    },
+    {
+      "id": "ring-nebula-photo-2",
+      "nasaId": "GSFC_20171208_Archive_e001464",
+      "imageUrl": "/assets/photos/deepsky/ring-nebula_2.jpg",
+      "nasaTitle": "Hubble reveals the Ring Nebula’s true shape",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001464"
+    }
+  ],
+  "andromeda": [
+    {
+      "id": "andromeda-photo-1",
+      "nasaId": "0002272",
+      "imageUrl": "/assets/photos/deepsky/andromeda_1.jpg",
+      "nasaTitle": "History of Chandra X-Ray Observatory",
+      "mission": "MSFC",
+      "dateCreated": "1999-10-13",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/0002272"
+    },
+    {
+      "id": "andromeda-photo-2",
+      "nasaId": "GSFC_20171208_Archive_e000839",
+      "imageUrl": "/assets/photos/deepsky/andromeda_2.jpg",
+      "nasaTitle": "Hubble’s High-Definition Panoramic View of the Andromeda Galaxy",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000839"
+    }
+  ],
+  "lmc": [
+    {
+      "id": "lmc-photo-1",
+      "nasaId": "iss071e418742",
+      "imageUrl": "/assets/photos/deepsky/lmc_1.jpg",
+      "nasaTitle": "The Large Magellanic Cloud and the Small Magellanic Cloud",
+      "mission": "JSC",
+      "dateCreated": "2024-08-06",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/iss071e418742"
+    }
+  ],
+  "halley": [
+    {
+      "id": "halley-photo-1",
+      "nasaId": "PIA17485",
+      "imageUrl": "/assets/photos/deepsky/halley_1.jpg",
+      "nasaTitle": "Comet Halley",
+      "mission": "JPL",
+      "dateCreated": "1986-03-14",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA17485"
+    }
+  ],
+  "encke": [
+    {
+      "id": "encke-photo-1",
+      "nasaId": "PIA17693",
+      "imageUrl": "/assets/photos/deepsky/encke_1.jpg",
+      "nasaTitle": "MESSENGER First Images of Comets Encke and ISON",
+      "mission": "JPL",
+      "dateCreated": "2013-11-14",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/PIA17693"
+    },
+    {
+      "id": "encke-photo-2",
+      "nasaId": "GSFC_20171208_Archive_e001304",
+      "imageUrl": "/assets/photos/deepsky/encke_2.jpg",
+      "nasaTitle": "Comet ISON Approaching the Sun [hd video]",
+      "mission": "GSFC",
+      "dateCreated": "2017-12-08",
+      "credit": "NASA / ESA / CSA (images.nasa.gov)",
+      "sourceArchiveUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001304"
+    }
+  ]
+}

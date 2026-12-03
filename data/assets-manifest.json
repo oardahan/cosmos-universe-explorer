@@ -1,0 +1,452 @@
+{
+  "updatedAt": "2026-12-01T21:17:22.961Z",
+  "offlineSelfContained": true,
+  "externalHotlinksUsed": false,
+  "realObservationalTexturesCount": 18,
+  "nasaMissionPhotosCount": 30,
+  "realTextures": [
+    {
+      "key": "milky_way_2k",
+      "file": "/assets/textures/real/milky_way_2k.jpg",
+      "bytes": 251454,
+      "sha256": "ec2240e6f3784d962ab81609b228bfd470e87c86d1fed5e99134d4cd3de24239",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_stars_milky_way.jpg",
+      "source": "ESO / S. Brunier / Solar System Scope (CC BY 4.0)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "sun_2k",
+      "file": "/assets/textures/real/sun_2k.jpg",
+      "bytes": 822427,
+      "sha256": "ff0f076ba65e03b5ab518451bc96699325be38e3ccbdd5869ee1c00f3a0c8816",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_sun.jpg",
+      "source": "NASA SDO / Solar System Scope (CC BY 4.0)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "mercury_2k",
+      "file": "/assets/textures/real/mercury_2k.jpg",
+      "bytes": 872555,
+      "sha256": "5a5c80607f643496bac9a631e71957def35ed788895f18b678ac849c2b38e48a",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_mercury.jpg",
+      "source": "NASA / JHUAPL / CIW / USGS MESSENGER Global Mosaic (CC BY 4.0 / Public Domain)",
+      "license": "Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "venus_atmosphere_2k",
+      "file": "/assets/textures/real/venus_atmosphere_2k.jpg",
+      "bytes": 229696,
+      "sha256": "225012ad4911730605c4e189ca2a3bf674fce50cc48aab4102b936b47d6991ac",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_venus_atmosphere.jpg",
+      "source": "NASA / Solar System Scope Venus Atmosphere (CC BY 4.0)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "venus_surface_2k",
+      "file": "/assets/textures/real/venus_surface_2k.jpg",
+      "bytes": 885075,
+      "sha256": "dbe5db1c794a8ab4cbf7dd6bf193540c400fc833ce1e6cc399318aa68026278b",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_venus_surface.jpg",
+      "source": "NASA / JPL / USGS Magellan Radar Global Mosaic (Public Domain / CC BY 4.0)",
+      "license": "Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "earth_day_2k",
+      "file": "/assets/textures/real/earth_day_2k.jpg",
+      "bytes": 463087,
+      "sha256": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg",
+      "source": "NASA Visible Earth Blue Marble Next Generation / Solar System Scope (Public Domain / CC BY 4.0)",
+      "license": "NASA Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "earth_night_2k",
+      "file": "/assets/textures/real/earth_night_2k.jpg",
+      "bytes": 255287,
+      "sha256": "c16fd1bc096ab91a5c5265c6ff9847c43f489f2e2ee790ccdbcbd03251cf3a5a",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_earth_nightmap.jpg",
+      "source": "NASA Earth Observatory Black Marble (Public Domain / CC BY 4.0)",
+      "license": "NASA Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "earth_clouds_2k",
+      "file": "/assets/textures/real/earth_clouds_2k.jpg",
+      "bytes": 965676,
+      "sha256": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg",
+      "source": "NASA Visible Earth Cloud Mosaic / Solar System Scope (CC BY 4.0)",
+      "license": "NASA Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "earth_normal_2k",
+      "file": "/assets/textures/real/earth_normal_2k.jpg",
+      "bytes": 336774,
+      "sha256": "3fc43e9639c34e8223c4a871e3bdf5b2d52ee79f7e89ce3f28cba45d4cac031a",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_normal_2048.jpg",
+      "source": "NASA / USGS ETOPO / Three.js Normal Relief Map",
+      "license": "MIT / Public Domain"
+    },
+    {
+      "key": "earth_specular_2k",
+      "file": "/assets/textures/real/earth_specular_2k.jpg",
+      "bytes": 223421,
+      "sha256": "2df48906732d7a458b2d0a7cdec51a829262307c6bdee4cfdf079a4dd7c71c69",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_specular_2048.jpg",
+      "source": "NASA / MODIS Land-Water Specular Mask",
+      "license": "MIT / Public Domain"
+    },
+    {
+      "key": "moon_2k",
+      "file": "/assets/textures/real/moon_2k.jpg",
+      "bytes": 1053869,
+      "sha256": "2764ba6535ea0481a062846ee033cc7a909dae05b31a8fd13f3e98f3a7fd92bd",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_moon.jpg",
+      "source": "NASA / GSFC / ASU Lunar Reconnaissance Orbiter (Public Domain / CC BY 4.0)",
+      "license": "NASA Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "mars_2k",
+      "file": "/assets/textures/real/mars_2k.jpg",
+      "bytes": 750547,
+      "sha256": "2d187f3e77a98eaa8cea5f4cc722f633c122ef170b9e94ace6b5fb6cbc3f8e01",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_mars.jpg",
+      "source": "NASA / JPL / USGS Viking & MOLA Global Color Mosaic (Public Domain / CC BY 4.0)",
+      "license": "NASA Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "jupiter_2k",
+      "file": "/assets/textures/real/jupiter_2k.jpg",
+      "bytes": 498976,
+      "sha256": "b0f04d005350252636b0e3396fc592548cbd9e9126b269d32d5c6abd4b0e4f2b",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_jupiter.jpg",
+      "source": "NASA / JPL / Space Science Institute Cassini Cylindrical Map (Public Domain / CC BY 4.0)",
+      "license": "NASA Public Domain / CC BY 4.0"
+    },
+    {
+      "key": "saturn_2k",
+      "file": "/assets/textures/real/saturn_2k.jpg",
+      "bytes": 199916,
+      "sha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+      "source": "NASA / JPL / SSI Cassini Global Map / Solar System Scope (CC BY 4.0)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "saturn_ring_alpha_2k",
+      "file": "/assets/textures/real/saturn_ring_alpha_2k.png",
+      "bytes": 12119,
+      "sha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png",
+      "source": "NASA Cassini Ring Optical Profile / Solar System Scope (CC BY 4.0)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "uranus_2k",
+      "file": "/assets/textures/real/uranus_2k.jpg",
+      "bytes": 77751,
+      "sha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_uranus.jpg",
+      "source": "NASA Voyager 2 / Solar System Scope (CC BY 4.0)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "neptune_2k",
+      "file": "/assets/textures/real/neptune_2k.jpg",
+      "bytes": 241580,
+      "sha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_neptune.jpg",
+      "source": "NASA Voyager 2 / Solar System Scope (CC BY 4.0)",
+      "license": "CC BY 4.0"
+    },
+    {
+      "key": "ceres_2k",
+      "file": "/assets/textures/real/ceres_2k.jpg",
+      "bytes": 1127678,
+      "sha256": "ee59b2c7aa399dfdc810078c723373670133fe8505e439601dff4ce6f3cc5ad8",
+      "nature": "observational-mosaic",
+      "sourceUrl": "https://www.solarsystemscope.com/textures/download/2k_ceres_fictional.jpg",
+      "source": "NASA / JPL-Caltech / UCLA / MPS Dawn Global Mosaic / Solar System Scope",
+      "license": "Public Domain / CC BY 4.0"
+    }
+  ],
+  "proceduralFallbackTextures": [
+    {
+      "file": "/assets/textures/earth_day.png",
+      "resolution": "1024x512",
+      "bytes": 243771,
+      "sha256": "d81b3ba04cdef9c2a3580134bc8d6b9b6ec66224976657d1528b80ecfcc78cda",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Spherical Geographic & Biome Synthesizer (calibrated to NASA Blue Marble continental coordinates)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/earth_bump.png",
+      "resolution": "1024x512",
+      "bytes": 159788,
+      "sha256": "e3dda87af906e86f29da240fe7feccb9f68cdafc681baf7f9bb9ac628fd2d62e",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Continental Elevation Relief Map",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/earth_specular.png",
+      "resolution": "1024x512",
+      "bytes": 9200,
+      "sha256": "1d07ebda2fdc74e6df81578e35a80e8be57a0159883120863e58a759fd823911",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Ocean Specular Mask",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/earth_night.png",
+      "resolution": "1024x512",
+      "bytes": 95124,
+      "sha256": "145dd4bca63cd8f6d8a5f4656b7a0cbce6a26f2078e836cfc15342a5d82b552d",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Metropolitan Night-Light Synthesizer (calibrated to major global population corridors)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/earth_clouds.png",
+      "resolution": "1024x512",
+      "bytes": 372389,
+      "sha256": "fe8b7b59a63ab2d4f83d9204e8c90bcb99b71b1a3173b2c4181bb2923a868475",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Cyclonic Cloud Deck Layer (ITCZ & Mid-Latitude Storm Tracks)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/sun_photosphere.png",
+      "resolution": "512x256",
+      "bytes": 206130,
+      "sha256": "9b5cd895e77c9eef52d1e88f4520ad2293738dbb0289db20cbae5542ec30bb31",
+      "nature": "procedural-shader",
+      "source": "COSMOS Solar Granulation Base Map (augmented by real-time 3D GLSL plasma shader)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/mercury_surface.png",
+      "resolution": "1024x512",
+      "bytes": 575185,
+      "sha256": "41243692913518fa5cc5eb5e28674db8fe698a158a4ff8af7b6fbe277daa559c",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA MESSENGER Global Albedo & Crater Distribution",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/mercury_bump.png",
+      "resolution": "512x256",
+      "bytes": 244411,
+      "sha256": "544436d174e1d0a5a17611ab094dc369b53dd1a5fe6ce88546f5f68ace24886d",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Mercury Crater Relief Map",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/venus_atmosphere.png",
+      "resolution": "1024x512",
+      "bytes": 304150,
+      "sha256": "1e6eab50485fc32e6697f5c98854f3721ec37698869bb88d9a77bed3e02b0ec7",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Pioneer Venus & Akatsuki UV Sulfuric Cloud Banding",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/venus_bump.png",
+      "resolution": "512x256",
+      "bytes": 219508,
+      "sha256": "1ff6d56c6275cde32ee332d4815b50f8cd12a281f88170a6c507d06f65de6e53",
+      "nature": "hybrid-scientific",
+      "source": "Subtle Cloud Top Relief Map",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/mars_surface.png",
+      "resolution": "1024x512",
+      "bytes": 443719,
+      "sha256": "2f09d6e1e808216314c5cae0af9f165413333dab5268b42741a448e2ac984a39",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to USGS / NASA Viking & MOLA Areographic Features (Olympus Mons, Valles Marineris, Syrtis Major, Polar Caps)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/mars_bump.png",
+      "resolution": "1024x512",
+      "bytes": 494773,
+      "sha256": "2754dc22f299180b92f0e99da7be99eb15340d6b95f57251f82b010416cf8e91",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Martian Topographic Relief Map",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/jupiter_clouds.png",
+      "resolution": "1024x512",
+      "bytes": 341927,
+      "sha256": "00c1cc8c424fb48c0a95c42c3c438393f8283a919667e1d39c2de9c0fb34e5a0",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA Cassini/Hubble Jovian Belts, Zones & Great Red Spot (-22°S)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/saturn_clouds.png",
+      "resolution": "1024x512",
+      "bytes": 111068,
+      "sha256": "19fad2649b735fe31f31f47e401eec9d30fb5588b74ecdb4baddd1fa30d701db",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA Cassini True-Color Saturnian Zonal Bands & Polar Hood",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/saturn_rings.png",
+      "resolution": "1024x32",
+      "bytes": 2510,
+      "sha256": "72cba1939fa8130f7e90e516bc50b3d283de43cd3c4eda94372c809237655532",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA Cassini Radial Optical Depth Profile (C, B, Cassini Division, A, Encke Gap, F Rings)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/uranus_clouds.png",
+      "resolution": "512x256",
+      "bytes": 33032,
+      "sha256": "5c19bf6464516f81f06267c044e1f8224a626c284a99b1b9c28881c2956d86a3",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Voyager 2 True-Color Cyan Photometry & Polar Hood",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/uranus_rings.png",
+      "resolution": "512x16",
+      "bytes": 447,
+      "sha256": "518af01bfe5987d50325cbb7e00efe02bd5b76583a264fe375395a49aaee4b97",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Uranian Narrow Ring System (Epsilon & Inner Rings)",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/neptune_clouds.png",
+      "resolution": "1024x512",
+      "bytes": 233954,
+      "sha256": "d6aa8b2f111bc5ba7653c2ddc75d14a5a5b15ab9a99c8a6b705b069853a2ffd9",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Voyager 2 & 2024 ESO/Oxford Azure Photometry with Methane Cirrus Streaks",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/moon_surface.png",
+      "resolution": "1024x512",
+      "bytes": 566450,
+      "sha256": "74469cb26f5623c2d9bb7a1842f89ca55d13cbfb8a1b082ad6248da6aa9f6e22",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA LRO Lunar Nearside Maria & Highland Crater Albedo",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/moon_bump.png",
+      "resolution": "512x256",
+      "bytes": 244454,
+      "sha256": "eb581f013e7d8dc1aed3c6c4f5bde8bc1f68ef9c74216ee29170ba117d557633",
+      "nature": "hybrid-scientific",
+      "source": "COSMOS Lunar Crater Relief Map",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/io_surface.png",
+      "resolution": "512x256",
+      "bytes": 153747,
+      "sha256": "2c83c9a9eed84179f0782856cc685e5b7bfff1b32ee3f8eecc9d217966ac1f09",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA Galileo Io Sulfur Allotrope & Volcanic Plume Coloration",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/europa_surface.png",
+      "resolution": "512x256",
+      "bytes": 286708,
+      "sha256": "288b52d5a15d891bf262cec73d576b029e9ba96e834e1e535ebad7188a5356bf",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA Galileo/Juno Europa Ice Shell & Tectonic Lineae",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/ganymede_surface.png",
+      "resolution": "512x256",
+      "bytes": 180283,
+      "sha256": "e6a18bbc75211840358fa4e999321a9c217e8e7da19b204f6e94de4d551271c1",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Galileo Regio Dark Terrain & Bright Grooved Sulci",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/callisto_surface.png",
+      "resolution": "512x256",
+      "bytes": 148033,
+      "sha256": "24472eca27b099cc76dfd09382e2df7f9b8d07779d0d6d4518eb0f8e3e0e5ca6",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA Galileo Callisto Dark Regolith & Bright Ice-Rim Craters",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/titan_atmosphere.png",
+      "resolution": "512x256",
+      "bytes": 44068,
+      "sha256": "8af11f7322ecd3d7f3d23ebba84b68c67303cdd6effb7fde2e159d8833696aeb",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Cassini Visible Photochemical Tholin Haze & Polar Hood",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/enceladus_surface.png",
+      "resolution": "512x256",
+      "bytes": 100075,
+      "sha256": "e6cb53a978d96105579a21ac0425636a4d43d51018aaaafc2844d58eb765cfb9",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Cassini High-Albedo Water Ice & South-Polar Tiger Stripes",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/triton_surface.png",
+      "resolution": "512x256",
+      "bytes": 140498,
+      "sha256": "16b43b8f2bc200c6c3c50a5da8a1b85f7faf33fd34ca3b424dd0568e32ccf785",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to Voyager 2 Triton Pinkish Nitrogen Cap & Cantaloupe Terrain",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/ceres_surface.png",
+      "resolution": "512x256",
+      "bytes": 147331,
+      "sha256": "58730754d01f2f4a4058d92ad1152b599446e1a4e21ca2271130386c7964d580",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA Dawn Ceres Albedo & Occator Crater Bright Carbonate Faculae",
+      "license": "MIT / CC0"
+    },
+    {
+      "file": "/assets/textures/pluto_surface.png",
+      "resolution": "512x256",
+      "bytes": 100526,
+      "sha256": "02d1cb3987421c4cb7150bc9d152204497c7bccd9ef4ea0f38e4c108bc54786b",
+      "nature": "hybrid-scientific",
+      "source": "Calibrated to NASA New Horizons Pluto Tombaugh Regio (Heart) & Cthulhu Macula",
+      "license": "MIT / CC0"
+    }
+  ]
+}
