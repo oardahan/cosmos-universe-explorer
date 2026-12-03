@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, ExternalLink, X, ZoomIn, ZoomOut } from 'lucide-react';
 import { useCosmosStore } from '@/stores/useCosmosStore';
 
@@ -9,6 +9,7 @@ export function PhotoLightboxModal() {
   const stepPhotoLightbox = useCosmosStore((s) => s.stepPhotoLightbox);
 
   const [zoomed, setZoomed] = useState(false);
+  const swipeStartXRef = useRef<number | null>(null);
 
   useEffect(() => {
     setZoomed(false);
@@ -46,17 +47,17 @@ export function PhotoLightboxModal() {
     >
       {/* Top Bar */}
       <div
-        className="flex items-center justify-between gap-3 max-w-6xl w-full mx-auto"
+        className="flex items-start sm:items-center justify-between gap-2 sm:gap-3 max-w-6xl w-full mx-auto"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="min-w-0">
-          <div className="flex items-center gap-2 text-xs text-sky-300 font-medium">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] sm:text-xs text-sky-300 font-medium">
             <span>{lightbox.bodyName}</span>
             <span>•</span>
-            <span>{photo.mission}</span>
-            <span className="font-mono text-slate-400">[{photo.nasaId}]</span>
+            <span className="truncate max-w-[45vw] sm:max-w-none">{photo.mission}</span>
+            <span className="hidden sm:inline font-mono text-slate-400">[{photo.nasaId}]</span>
             {hasMultiple && (
-              <span className="px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 font-mono text-[11px]">
+              <span className="px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 font-mono text-[10px] sm:text-[11px]">
                 {lightbox.index + 1} / {lightbox.photos.length}
               </span>
             )}
@@ -66,7 +67,7 @@ export function PhotoLightboxModal() {
           </h2>
         </div>
 
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
           <button
             type="button"
             onClick={() => setZoomed(!zoomed)}
@@ -80,10 +81,11 @@ export function PhotoLightboxModal() {
             href={photo.sourceArchiveUrl}
             target="_blank"
             rel="noreferrer"
-            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-700 text-xs text-sky-300 transition"
+            className="inline-flex items-center gap-1.5 p-2 sm:px-3 sm:py-2 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-700 text-xs text-sky-300 transition"
+            title="NASA Archive"
           >
-            <span>NASA Archive</span>
-            <ExternalLink className="w-3.5 h-3.5" />
+            <span className="hidden sm:inline">NASA Archive</span>
+            <ExternalLink className="w-4 h-4 sm:w-3.5 sm:h-3.5" />
           </a>
 
           <button
@@ -98,10 +100,22 @@ export function PhotoLightboxModal() {
         </div>
       </div>
 
-      {/* Main Image Stage */}
+      {/* Main Image Stage (Supports touch swipe left/right on mobile) */}
       <div
-        className="relative flex-1 flex items-center justify-center my-3 overflow-auto max-w-6xl w-full mx-auto"
+        className="relative flex-1 flex items-center justify-center my-2 sm:my-3 overflow-auto max-w-6xl w-full mx-auto"
         onClick={(e) => e.stopPropagation()}
+        onTouchStart={(e) => {
+          if (zoomed || e.touches.length !== 1) return;
+          swipeStartXRef.current = e.touches[0]?.clientX ?? null;
+        }}
+        onTouchEnd={(e) => {
+          if (zoomed || !hasMultiple || swipeStartXRef.current === null) return;
+          const endX = e.changedTouches[0]?.clientX ?? swipeStartXRef.current;
+          const dx = endX - swipeStartXRef.current;
+          swipeStartXRef.current = null;
+          if (dx < -45) stepPhotoLightbox(1);
+          else if (dx > 45) stepPhotoLightbox(-1);
+        }}
       >
         {hasMultiple && (
           <button

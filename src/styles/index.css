@@ -19,9 +19,41 @@
     width: 100vw;
     height: 100dvh;
     overflow: hidden;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
     background: radial-gradient(circle at 50% 50%, #070b14 0%, #03050a 100%);
     font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
   }
+
+  button,
+  select,
+  input,
+  a {
+    touch-action: manipulation;
+  }
+
+  /* Prevent iOS Safari forced page zoom when focusing form inputs on mobile */
+  @media (max-width: 767px) {
+    input[type='text'],
+    input[type='number'],
+    input[type='date'],
+    select {
+      font-size: 16px;
+    }
+  }
+}
+
+.cosmos-no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.cosmos-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.cosmos-safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
 }
 
 /* Custom sleek glassmorphic scrollbars */

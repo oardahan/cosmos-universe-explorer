@@ -17,9 +17,10 @@ describe('COSMOS UI Integration & Fallback Flow', () => {
     });
   });
 
-  it('renders Intro Screen in Turkish, launches exploration, and gracefully renders 2D fallback when WebGL is absent', () => {
+  it('renders Intro Screen in Turkish, starts at 1x Live speed on launch & collective orbit, and renders 2D fallback cleanly', () => {
     render(<App />);
 
+    expect(useCosmosStore.getState().timeSpeed).toBe(1);
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(
       screen.getByText(/Evreni daha önce hiç görmediğin şekilde keşfet/i)
@@ -27,9 +28,20 @@ describe('COSMOS UI Integration & Fallback Flow', () => {
 
     fireEvent.click(screen.getByTestId('intro-start-explore'));
 
-    // Intro closes, 2D fallback activates cleanly in JSDOM, Earth Info Panel opens
+    // Intro closes, 1x Live speed stays active, Earth Info Panel opens
+    expect(useCosmosStore.getState().timeSpeed).toBe(1);
     expect(screen.getByTestId('cosmos-2d-fallback')).toBeInTheDocument();
     expect(screen.getByTestId('planet-info-panel')).toBeInTheDocument();
+
+    // Collective Orbit View also launches at 1x Live speed
+    useCosmosStore.getState().setTimeSpeed(2_592_000);
+    fireEvent.click(screen.getByTestId('nav-collective-orbit-btn'));
+    expect(useCosmosStore.getState().timeSpeed).toBe(1);
+    expect(useCosmosStore.getState().selectedBodyId).toBeNull();
+
+    useCosmosStore.getState().setTimeSpeed(15_778_800);
+    fireEvent.click(screen.getByTestId('dock-collective-orbit-btn'));
+    expect(useCosmosStore.getState().timeSpeed).toBe(1);
   });
 
   it('supports bilingual search (Saturn / Satürn) and opens target Info Panel tabs', () => {

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { Html } from '@react-three/drei';
-import { useFrame } from '@react-three/fiber';
+import { useFrame, useThree } from '@react-three/fiber';
 import type { CelestialBodyData, Language, ScaleMode } from '@/data/types';
 import { CELESTIAL_BODIES } from '@/data/solarSystemBodies';
 import { computeAxialRotationRadians } from '@/simulation/orbits/keplerSolver';
@@ -78,6 +78,8 @@ export function CelestialBodyNode({
   const rootGroupRef = useRef<THREE.Group>(null);
   const spinGroupRef = useRef<THREE.Group>(null);
   const coronaBillboardRef = useRef<THREE.Mesh>(null);
+  const viewportWidth = useThree((s) => s.size.width);
+  const isCompactMobile = viewportWidth < 768;
 
   const isVisibleInScene =
     scaleMode !== 'comparison' || comparisonBodyIds.includes(body.id);
@@ -284,15 +286,26 @@ export function CelestialBodyNode({
   const segments =
     body.category === 'moon' ? Math.max(32, Math.floor(sphereSegments * 0.8)) : sphereSegments;
 
-  const hitSphereRadius = Math.max(
-    radius * 1.12,
-    scaleMode === 'true-scale' ? 2.4 : radius * 1.08
-  );
+  const hitSphereRadius =
+    body.category === 'moon'
+      ? Math.max(radius * 1.3, 0.08)
+      : Math.max(
+          radius * 1.28,
+          scaleMode === 'true-scale' ? 3.0 : isCompactMobile ? 1.35 : radius * 1.12
+        );
+
+  const isPrimarySolarBody = body.id === 'sun' || body.category === 'planet';
+  const isDeepSkyBackdrop = body.orbital?.kind === 'deep-sky-j2000';
+  const compactDisplayName = body.names[language].split(' (')[0];
 
   const shouldShowLabel =
     !hideAllUi &&
     showLabels &&
-    (body.category !== 'moon' || isSelected || isHovered || scaleMode === 'comparison');
+    (scaleMode === 'comparison' ||
+      isHovered ||
+      (!isSelected &&
+        !isDeepSkyBackdrop &&
+        (isCompactMobile ? isPrimarySolarBody : body.category !== 'moon')));
 
   return (
     <group ref={rootGroupRef}>
@@ -417,7 +430,7 @@ export function CelestialBodyNode({
               spaceAudio.playSelectChime();
               onSelect(body.id);
             }}
-            className={`group flex items-center gap-1.5 px-2 py-0.5 rounded-full text-[11px] font-medium tracking-wide transition-all select-none whitespace-nowrap ${
+            className={`group flex items-center gap-1 sm:gap-1.5 px-1.5 sm:px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium tracking-wide transition-all select-none whitespace-nowrap ${
               isSelected
                 ? 'bg-sky-500/30 text-sky-100 border border-sky-400/80 shadow-electric scale-105'
                 : isHovered
@@ -429,7 +442,7 @@ export function CelestialBodyNode({
               className="w-1.5 h-1.5 rounded-full shrink-0"
               style={{ backgroundColor: body.visual.orbitLineColor }}
             />
-            <span>{body.names[language]}</span>
+            <span>{compactDisplayName}</span>
           </button>
         </Html>
       )}

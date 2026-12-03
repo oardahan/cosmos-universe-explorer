@@ -19,6 +19,7 @@ interface FlightState {
   startCamPos: THREE.Vector3;
   startTarget: THREE.Vector3;
   relativeOffset: THREE.Vector3;
+  targetYOffset: number;
   fixedEndTarget: THREE.Vector3 | null;
 }
 
@@ -28,7 +29,9 @@ function easeInOutCubic(t: number): number {
 
 export function CameraRig() {
   const controlsRef = useRef<OrbitControlsImpl>(null);
-  const { camera, gl, scene } = useThree();
+  const { camera, gl, scene, size } = useThree();
+  const sizeRef = useRef(size);
+  sizeRef.current = size;
 
   const selectedBodyId = useCosmosStore((s) => s.selectedBodyId);
   const scaleMode = useCosmosStore((s) => s.scaleMode);
@@ -50,6 +53,7 @@ export function CameraRig() {
     startCamPos: new THREE.Vector3(0, 75, 140),
     startTarget: new THREE.Vector3(0, 0, 0),
     relativeOffset: new THREE.Vector3(0, 1.5, 4.5),
+    targetYOffset: 0,
     fixedEndTarget: null,
   });
 
@@ -102,7 +106,10 @@ export function CameraRig() {
   useEffect(() => {
     if (cameraResetNonce === 0 || !controlsRef.current) return;
     prevTrackedBodyPosRef.current = null;
-    const overviewDist = scaleMode === 'true-scale' ? 3800 : 255;
+    const { width, height } = sizeRef.current;
+    const aspect = height > 0 ? width / height : 1.6;
+    const portraitScale = aspect < 1 ? Math.min(1.48, 0.88 / Math.max(aspect, 0.45)) : 1;
+    const overviewDist = (scaleMode === 'true-scale' ? 3800 : 255) * portraitScale;
     const destOffset = new THREE.Vector3(0, overviewDist * 0.58, overviewDist);
 
     if (reducedMotion) {
@@ -120,6 +127,7 @@ export function CameraRig() {
       startCamPos: camera.position.clone(),
       startTarget: controlsRef.current.target.clone(),
       relativeOffset: destOffset,
+      targetYOffset: 0,
       fixedEndTarget: new THREE.Vector3(0, 0, 0),
     };
   }, [cameraResetNonce, scaleMode, reducedMotion, camera]);
@@ -129,6 +137,11 @@ export function CameraRig() {
     if (!controlsRef.current) return;
     prevTrackedBodyPosRef.current = null;
 
+    const { width, height } = sizeRef.current;
+    const aspect = height > 0 ? width / height : 1.6;
+    const isMobilePortrait = width < 768 && aspect < 1;
+    const panelOpen = useCosmosStore.getState().infoPanelOpen;
+
     if (scaleMode === 'comparison') {
       const lineup = computeComparisonLineupPositions(comparisonBodyIds);
       let span = 18;
@@ -136,10 +149,13 @@ export function CameraRig() {
         const xs = Array.from(lineup.values()).map((v) => Math.abs(v.position.x) + v.radius * 2);
         span = Math.max(12, Math.max(...xs) * 2.15);
       }
-      const offset = new THREE.Vector3(0, span * 0.22, span * 1.25);
+      const portraitLineupScale = aspect < 1 ? Math.min(2.15, 0.96 / Math.max(aspect, 0.43)) : 1;
+      const effectiveSpan = span * portraitLineupScale;
+      const endTarget = new THREE.Vector3(0, isMobilePortrait ? -effectiveSpan * 0.16 : 0, 0);
+      const offset = new THREE.Vector3(0, effectiveSpan * 0.22, effectiveSpan * 1.25);
       if (reducedMotion) {
-        controlsRef.current.target.set(0, 0, 0);
-        camera.position.copy(offset);
+        controlsRef.current.target.copy(endTarget);
+        camera.position.copy(endTarget).add(offset);
         controlsRef.current.update();
         flightRef.current.active = false;
         return;
@@ -151,14 +167,16 @@ export function CameraRig() {
         startCamPos: camera.position.clone(),
         startTarget: controlsRef.current.target.clone(),
         relativeOffset: offset,
-        fixedEndTarget: new THREE.Vector3(0, 0, 0),
+        targetYOffset: 0,
+        fixedEndTarget: endTarget,
       };
       return;
     }
 
     const body = selectedBodyId ? getBodyById(selectedBodyId) : undefined;
     if (!body || cameraMode === 'overview') {
-      const overviewDist = scaleMode === 'true-scale' ? 3800 : 255;
+      const portraitScale = aspect < 1 ? Math.min(1.48, 0.88 / Math.max(aspect, 0.45)) : 1;
+      const overviewDist = (scaleMode === 'true-scale' ? 3800 : 255) * portraitScale;
       const offset = new THREE.Vector3(0, overviewDist * 0.58, overviewDist);
       if (reducedMotion) {
         controlsRef.current.target.set(0, 0, 0);
@@ -174,6 +192,7 @@ export function CameraRig() {
         startCamPos: camera.position.clone(),
         startTarget: controlsRef.current.target.clone(),
         relativeOffset: offset,
+        targetYOffset: 0,
         fixedEndTarget: new THREE.Vector3(0, 0, 0),
       };
       return;
@@ -199,7 +218,23 @@ export function CameraRig() {
         : body.id === 'sun' || body.id === 'betelgeuse'
         ? 4.4
         : 3.85;
-    const dist = Math.max(r * mult, scaleMode === 'true-scale' ? r * 4.2 : 1.25);
+    const isWideBody = Boolean(
+      body.visual.ringOuterRatio ||
+        body.category === 'comet' ||
+        body.category === 'exoplanet-system' ||
+        body.category === 'galaxy'
+    );
+    const portraitFocusMult =
+      aspect < 1
+        ? isWideBody
+          ? Math.min(1.88, 0.96 / Math.max(aspect, 0.44))
+          : Math.min(1.42, 0.9 / Math.max(aspect, 0.46))
+        : 1;
+    const dist = Math.max(
+      r * mult * portraitFocusMult,
+      scaleMode === 'true-scale' ? r * 4.2 * portraitFocusMult : 1.35
+    );
+    const targetYOffset = isMobilePortrait && panelOpen ? -dist * 0.17 : 0;
 
     // Approach from sunlit-angled hemisphere so day/night terminator looks dramatic!
     const bodyPos = computeBodyScenePosition(body.id, simulationClock.getTimeMs(), scaleMode);
@@ -221,14 +256,15 @@ export function CameraRig() {
     const relativeOffset = viewDir.multiplyScalar(dist);
 
     if (reducedMotion) {
-      controlsRef.current.target.set(bodyPos.x, bodyPos.y, bodyPos.z);
+      controlsRef.current.target.set(bodyPos.x, bodyPos.y + targetYOffset, bodyPos.z);
       camera.position.set(
         bodyPos.x + relativeOffset.x,
-        bodyPos.y + relativeOffset.y,
+        bodyPos.y + targetYOffset + relativeOffset.y,
         bodyPos.z + relativeOffset.z
       );
       controlsRef.current.update();
       flightRef.current.active = false;
+      prevTrackedBodyPosRef.current = new THREE.Vector3(bodyPos.x, bodyPos.y, bodyPos.z);
       return;
     }
 
@@ -239,6 +275,7 @@ export function CameraRig() {
       startCamPos: camera.position.clone(),
       startTarget: controlsRef.current.target.clone(),
       relativeOffset,
+      targetYOffset,
       fixedEndTarget: null,
     };
   }, [
@@ -370,14 +407,16 @@ export function CameraRig() {
       const t = Math.min(1, flight.elapsed / flight.duration);
       const eased = easeInOutCubic(t);
 
+      const rawBodyVec = activeBody
+        ? (() => {
+            const p = computeBodyScenePosition(activeBody.id, simMs, scaleMode, comparisonBodyIds);
+            return new THREE.Vector3(p.x, p.y, p.z);
+          })()
+        : new THREE.Vector3(0, 0, 0);
+
       const destTarget =
         flight.fixedEndTarget ??
-        (() => {
-          const p = activeBody
-            ? computeBodyScenePosition(activeBody.id, simMs, scaleMode, comparisonBodyIds)
-            : { x: 0, y: 0, z: 0 };
-          return new THREE.Vector3(p.x, p.y, p.z);
-        })();
+        new THREE.Vector3(rawBodyVec.x, rawBodyVec.y + flight.targetYOffset, rawBodyVec.z);
 
       const destCam = destTarget.clone().add(flight.relativeOffset);
 
@@ -386,7 +425,7 @@ export function CameraRig() {
 
       if (t >= 1) {
         flight.active = false;
-        prevTrackedBodyPosRef.current = destTarget.clone();
+        prevTrackedBodyPosRef.current = flight.fixedEndTarget ? null : rawBodyVec.clone();
       }
       controls.update();
       return;

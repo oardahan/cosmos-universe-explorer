@@ -1,6 +1,8 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
   Camera,
+  ChevronDown,
+  ChevronUp,
   Cloud,
   CloudOff,
   Crosshair,
@@ -64,6 +66,8 @@ export function PlanetInfoPanel() {
 
   const [simMs, setSimMs] = useState<number>(() => simulationClock.getTimeMs());
   const [selectedLayerId, setSelectedLayerId] = useState<string | null>(null);
+  const [mobileSheetMode, setMobileSheetMode] = useState<'peek' | 'half' | 'full'>('half');
+  const touchStartYRef = useRef<number | null>(null);
 
   useEffect(() => {
     return simulationClock.subscribe((ms) => setSimMs(ms));
@@ -83,6 +87,10 @@ export function PlanetInfoPanel() {
       setActiveTab('overview');
     }
   }, [body, bodyPhotos.length, activeTab, setActiveTab]);
+
+  useEffect(() => {
+    setMobileSheetMode('half');
+  }, [selectedBodyId]);
 
   if (!infoPanelOpen || !body || scaleMode === 'comparison') {
     return null;
@@ -112,48 +120,130 @@ export function PlanetInfoPanel() {
 
   const supportsCloudToggle = body.id === 'venus' || body.id === 'earth';
 
+  const mobileHeightClass =
+    mobileSheetMode === 'full'
+      ? 'max-h-[78dvh]'
+      : mobileSheetMode === 'peek'
+      ? 'max-h-[4.5rem]'
+      : 'max-h-[46dvh]';
+
+  const cycleMobileSheet = () => {
+    setMobileSheetMode((prev) =>
+      prev === 'half' ? 'full' : prev === 'full' ? 'peek' : 'half'
+    );
+  };
+
   return (
     <aside
       aria-label={`${body.names[language]} Information`}
       data-testid="planet-info-panel"
-      className={`fixed z-20 right-3 bottom-24 md:top-[4.25rem] w-[calc(100vw-1.5rem)] sm:w-[405px] max-h-[56dvh] md:max-h-none rounded-2xl ${glassClass} flex flex-col overflow-hidden`}
+      className={`fixed z-20 left-2.5 right-2.5 bottom-[4.4rem] md:left-auto md:right-3 md:bottom-24 md:top-[4.25rem] md:w-[405px] ${mobileHeightClass} md:max-h-none rounded-2xl ${glassClass} flex flex-col overflow-hidden transition-[max-height] duration-200`}
     >
+      {/* Mobile Drag / Swipe Grab Handle */}
+      <div
+        className="md:hidden flex items-center justify-center pt-2 pb-0.5 cursor-grab active:cursor-grabbing select-none shrink-0"
+        onClick={cycleMobileSheet}
+        onTouchStart={(e) => {
+          touchStartYRef.current = e.touches[0]?.clientY ?? null;
+        }}
+        onTouchEnd={(e) => {
+          if (touchStartYRef.current === null) return;
+          const endY = e.changedTouches[0]?.clientY ?? touchStartYRef.current;
+          const dy = endY - touchStartYRef.current;
+          touchStartYRef.current = null;
+          if (dy < -28) {
+            setMobileSheetMode((prev) => (prev === 'peek' ? 'half' : 'full'));
+          } else if (dy > 28) {
+            setMobileSheetMode((prev) => (prev === 'full' ? 'half' : 'peek'));
+          }
+        }}
+      >
+        <div className="w-10 h-1 rounded-full bg-slate-500/60" />
+      </div>
+
       {/* Header */}
-      <div className="p-4 border-b border-slate-800/80 space-y-3">
-        <div className="flex items-start justify-between gap-2">
-          <div className="flex items-center gap-3 min-w-0">
+      <div
+        className="px-3.5 pt-2 pb-2.5 md:p-4 border-b border-slate-800/80 space-y-2.5 shrink-0"
+        onTouchStart={(e) => {
+          touchStartYRef.current = e.touches[0]?.clientY ?? null;
+        }}
+        onTouchEnd={(e) => {
+          if (touchStartYRef.current === null) return;
+          const endY = e.changedTouches[0]?.clientY ?? touchStartYRef.current;
+          const dy = endY - touchStartYRef.current;
+          touchStartYRef.current = null;
+          if (dy < -32) {
+            setMobileSheetMode((prev) => (prev === 'peek' ? 'half' : 'full'));
+          } else if (dy > 32) {
+            setMobileSheetMode((prev) => (prev === 'full' ? 'half' : 'peek'));
+          }
+        }}
+      >
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5 md:gap-3 min-w-0">
             <div
-              className="w-9 h-9 rounded-full shrink-0 shadow-lg border border-white/15"
+              className="w-8 h-8 md:w-9 md:h-9 rounded-full shrink-0 shadow-lg border border-white/15"
               style={{
                 background: `radial-gradient(circle at 32% 30%, ${body.visual.baseColor}, ${body.visual.secondaryColor})`,
               }}
             />
             <div className="min-w-0">
-              <h2 className="text-lg font-display font-bold text-white leading-tight truncate">
+              <h2 className="text-base md:text-lg font-display font-bold text-white leading-tight truncate">
                 {body.names[language]}
               </h2>
-              <p className="text-xs text-sky-300/90 truncate">
+              <p className="text-[11px] md:text-xs text-sky-300/90 truncate">
                 {body.classificationLabel[language]}
               </p>
             </div>
           </div>
 
-          <button
-            type="button"
-            onClick={() => setInfoPanelOpen(false)}
-            aria-label={t.infoPanel.close}
-            className="p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800/70 transition"
-          >
-            <X className="w-4 h-4" />
-          </button>
+          <div className="flex items-center gap-1 shrink-0">
+            <button
+              type="button"
+              onClick={cycleMobileSheet}
+              data-testid="mobile-sheet-toggle-btn"
+              className="md:hidden inline-flex items-center gap-1 px-2 py-1.5 rounded-xl bg-slate-900/80 border border-slate-700/70 text-[11px] text-sky-300"
+              aria-label="Toggle Sheet Height"
+            >
+              {mobileSheetMode === 'full' ? (
+                <>
+                  <ChevronDown className="w-3.5 h-3.5" />
+                  <span>{language === 'tr' ? 'Küçült' : 'Compact'}</span>
+                </>
+              ) : mobileSheetMode === 'peek' ? (
+                <>
+                  <ChevronUp className="w-3.5 h-3.5" />
+                  <span>{language === 'tr' ? 'Aç' : 'Expand'}</span>
+                </>
+              ) : (
+                <>
+                  <ChevronUp className="w-3.5 h-3.5" />
+                  <span>{language === 'tr' ? 'Tam Aç' : 'Full'}</span>
+                </>
+              )}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setInfoPanelOpen(false)}
+              aria-label={t.infoPanel.close}
+              className="min-w-[32px] min-h-[32px] inline-flex items-center justify-center p-1.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800/70 transition"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
         </div>
 
-        {/* Quick Camera, Cloud-Peel & Comparison Actions */}
-        <div className="flex flex-wrap items-center gap-1.5">
+        {/* Quick Camera, Cloud-Peel & Comparison Actions (Single swipeable row on mobile) */}
+        <div
+          className={`${
+            mobileSheetMode === 'peek' ? 'hidden md:flex' : 'flex'
+          } flex-nowrap md:flex-wrap items-center gap-1.5 overflow-x-auto md:overflow-visible cosmos-no-scrollbar`}
+        >
           <button
             type="button"
             onClick={() => selectBody(body.id, true)}
-            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-200 border border-sky-400/40 text-[11px] font-medium transition"
+            className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-200 border border-sky-400/40 text-[11px] font-medium whitespace-nowrap transition"
           >
             <Crosshair className="w-3 h-3" />
             <span>{t.infoPanel.focusCamera}</span>
@@ -163,7 +253,7 @@ export function PlanetInfoPanel() {
             <button
               type="button"
               onClick={() => setCameraMode(cameraMode === 'follow' ? 'focus' : 'follow')}
-              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition ${
+              className={`shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-medium border whitespace-nowrap transition ${
                 cameraMode === 'follow'
                   ? 'bg-emerald-500/25 text-emerald-200 border-emerald-400/50'
                   : 'bg-slate-900/75 text-slate-300 border-slate-700/60 hover:text-white'
@@ -179,7 +269,7 @@ export function PlanetInfoPanel() {
               type="button"
               onClick={toggleCloudsLayer}
               data-testid="toggle-clouds-surface-btn"
-              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-medium border transition ${
+              className={`shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-medium border whitespace-nowrap transition ${
                 !showCloudsLayer
                   ? 'bg-amber-500/25 text-amber-200 border-amber-400/50'
                   : 'bg-slate-900/75 text-slate-300 border-slate-700/60 hover:text-white'
@@ -207,7 +297,7 @@ export function PlanetInfoPanel() {
                 setComparisonBodies(['sun', 'betelgeuse']);
                 setScaleMode('comparison');
               }}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-400/50 text-[11px] font-medium transition"
+              className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-400/50 text-[11px] font-medium whitespace-nowrap transition"
             >
               <Scale className="w-3 h-3 text-amber-300" />
               <span>{language === 'tr' ? 'Güneş ile Boyut Karşılaştır' : 'Compare Size with Sun'}</span>
@@ -221,7 +311,7 @@ export function PlanetInfoPanel() {
                 setComparisonBodies(['earth', body.id]);
                 setScaleMode('comparison');
               }}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900/75 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700/60 text-[11px] font-medium transition"
+              className="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900/75 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700/60 text-[11px] font-medium whitespace-nowrap transition"
             >
               <Scale className="w-3 h-3 text-sky-400" />
               <span>{t.infoPanel.compareWithEarth}</span>
@@ -233,7 +323,9 @@ export function PlanetInfoPanel() {
       {/* Scrollable Tabs Bar */}
       <div
         role="tablist"
-        className="flex items-center gap-1 px-3 py-2 border-b border-slate-800/80 overflow-x-auto shrink-0"
+        className={`${
+          mobileSheetMode === 'peek' ? 'hidden md:flex' : 'flex'
+        } items-center gap-1 px-3 py-1.5 md:py-2 border-b border-slate-800/80 overflow-x-auto cosmos-no-scrollbar shrink-0`}
       >
         {visibleTabs.map((tab) => {
           const isActive = activeTab === tab;
@@ -243,9 +335,12 @@ export function PlanetInfoPanel() {
               role="tab"
               type="button"
               aria-selected={isActive}
-              onClick={() => setActiveTab(tab)}
+              onClick={() => {
+                setActiveTab(tab);
+                if (mobileSheetMode === 'peek') setMobileSheetMode('half');
+              }}
               data-testid={`info-tab-${tab}`}
-              className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition ${
+              className={`inline-flex items-center gap-1 px-2.5 py-1.5 md:py-1 rounded-lg text-xs font-medium whitespace-nowrap transition ${
                 isActive
                   ? 'bg-sky-500/25 text-sky-200 border border-sky-400/40'
                   : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/45'
@@ -262,7 +357,11 @@ export function PlanetInfoPanel() {
       </div>
 
       {/* Tab Content */}
-      <div className="flex-1 overflow-y-auto p-4 space-y-4 text-xs leading-relaxed text-slate-200">
+      <div
+        className={`${
+          mobileSheetMode === 'peek' ? 'hidden md:block' : 'block'
+        } flex-1 overflow-y-auto p-3.5 md:p-4 space-y-4 text-xs leading-relaxed text-slate-200`}
+      >
         {activeTab === 'overview' && (
           <div className="space-y-4">
             {/* Featured Real NASA Spacecraft Photograph Card */}
@@ -278,7 +377,7 @@ export function PlanetInfoPanel() {
                     src={bodyPhotos[0].imageUrl}
                     alt={bodyPhotos[0].title[language]}
                     loading="lazy"
-                    className="w-full h-44 object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+                    className="w-full h-32 sm:h-44 object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/25 to-transparent" />
                   <div className="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-medium text-sky-300">

@@ -37,6 +37,12 @@ export function resolveQualityProfile(
   enableBloomPref: boolean
 ): QualityProfile {
   let effective: Exclude<QualityPreset, 'auto'> = 'high';
+  const isMobileViewport =
+    typeof window !== 'undefined' &&
+    (window.innerWidth < 768 ||
+      (typeof window.matchMedia === 'function' &&
+        window.matchMedia('(pointer: coarse)').matches));
+
   if (preset === 'auto') {
     const cores = typeof navigator !== 'undefined' ? navigator.hardwareConcurrency || 4 : 4;
     const mem =
@@ -44,7 +50,7 @@ export function resolveQualityProfile(
         ? Number((navigator as unknown as { deviceMemory?: number }).deviceMemory || 8)
         : 8;
     if (cores <= 2 || mem <= 2) effective = 'low';
-    else if (cores <= 4 || mem <= 4) effective = 'medium';
+    else if (isMobileViewport || cores <= 4 || mem <= 4) effective = 'medium';
     else effective = 'high';
   } else {
     effective = preset;
@@ -64,14 +70,14 @@ export function resolveQualityProfile(
       };
     case 'medium':
       return {
-        dpr: [1, 1.35],
+        dpr: [1, 1.5],
         sphereSegments: 48,
         starCount: 5500,
-        asteroidCount: 800,
-        kuiperCount: 500,
+        asteroidCount: 750,
+        kuiperCount: 450,
         enableShadows: false,
-        enablePostProcessing: enableBloomPref,
-        bloomIntensity: 0.55,
+        enablePostProcessing: preset === 'auto' && isMobileViewport ? false : enableBloomPref,
+        bloomIntensity: preset === 'auto' && isMobileViewport ? 0 : 0.55,
       };
     case 'high':
       return {
@@ -260,7 +266,7 @@ export const useCosmosStore = create<CosmosState>()(
       searchModalOpen: false,
 
       isPlaying: true,
-      timeSpeed: 2_592_000, // 1 Month / sec default so planetary orbits flow visibly!
+      timeSpeed: 1, // 1x (Live) real-time flow on startup
       timeDirection: 1,
 
       scaleMode: 'educational',
@@ -320,7 +326,8 @@ export const useCosmosStore = create<CosmosState>()(
             infoPanelOpen: false,
             showOrbits: true,
             isPlaying: true,
-            timeSpeed: 15_778_800, // 6 Months / sec panoramic collective orbit
+            timeDirection: 1,
+            timeSpeed: 1, // 1x (Live) real-time collective orbit view
             cameraMode: 'overview',
             cameraResetNonce: get().cameraResetNonce + 1,
           });
@@ -331,9 +338,12 @@ export const useCosmosStore = create<CosmosState>()(
           scaleMode: 'educational',
           selectedBodyId: 'earth',
           infoPanelOpen: true,
+          isPlaying: true,
+          timeDirection: 1,
+          timeSpeed: 1,
           cameraMode: 'focus',
-      showCloudsLayer: true,
-      lightbox: null,
+          showCloudsLayer: true,
+          lightbox: null,
           cameraFlightNonce: get().cameraFlightNonce + 1,
         });
       },
@@ -342,14 +352,32 @@ export const useCosmosStore = create<CosmosState>()(
         set((state) => ({
           selectedBodyId: bodyId,
           infoPanelOpen: bodyId ? openPanel : false,
+          leftDrawerOpen:
+            typeof window !== 'undefined' && window.innerWidth < 768
+              ? false
+              : state.leftDrawerOpen,
           cameraMode: bodyId ? (state.cameraMode === 'follow' ? 'follow' : 'focus') : 'overview',
           cameraFlightNonce: state.cameraFlightNonce + 1,
         })),
 
       setHoveredBody: (bodyId) => set({ hoveredBodyId: bodyId }),
       setActiveTab: (tab) => set({ activeTab: tab }),
-      setInfoPanelOpen: (open) => set({ infoPanelOpen: open }),
-      setLeftDrawerOpen: (open) => set({ leftDrawerOpen: open }),
+      setInfoPanelOpen: (open) =>
+        set((state) => ({
+          infoPanelOpen: open,
+          leftDrawerOpen:
+            open && typeof window !== 'undefined' && window.innerWidth < 768
+              ? false
+              : state.leftDrawerOpen,
+        })),
+      setLeftDrawerOpen: (open) =>
+        set((state) => ({
+          leftDrawerOpen: open,
+          infoPanelOpen:
+            open && typeof window !== 'undefined' && window.innerWidth < 768
+              ? false
+              : state.infoPanelOpen,
+        })),
       setSettingsModalOpen: (open) => set({ settingsModalOpen: open }),
       setControlsGuideOpen: (open) => set({ controlsGuideOpen: open }),
       setEphemerisInfoOpen: (open) => set({ ephemerisInfoOpen: open }),
@@ -473,13 +501,15 @@ export const useCosmosStore = create<CosmosState>()(
           cameraFlightNonce: s.cameraFlightNonce + 1,
         })),
 
-      startCollectiveOrbitView: (speed = 15_778_800) =>
+      startCollectiveOrbitView: (speed = 1) =>
         set((s) => ({
           tourActive: false,
           scaleMode: 'educational',
           comparisonDrawerOpen: false,
           selectedBodyId: null,
           infoPanelOpen: false,
+          leftDrawerOpen:
+            typeof window !== 'undefined' && window.innerWidth < 768 ? false : s.leftDrawerOpen,
           showOrbits: true,
           isPlaying: true,
           timeDirection: 1,

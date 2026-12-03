@@ -122,7 +122,7 @@ export function SolarSystemCanvas() {
         gl={{
           antialias: true,
           powerPreference: 'high-performance',
-          preserveDrawingBuffer: true,
+          preserveDrawingBuffer: false,
           logarithmicDepthBuffer: true,
           toneMapping: THREE.ACESFilmicToneMapping,
           toneMappingExposure: 1.08,

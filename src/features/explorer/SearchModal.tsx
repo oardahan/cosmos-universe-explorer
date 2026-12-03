@@ -41,17 +41,18 @@ export function SearchModal() {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 px-4 bg-black/65 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-start justify-center pt-3 sm:pt-24 px-2.5 sm:px-4 bg-black/65 backdrop-blur-sm"
+      style={{ paddingTop: 'max(0.75rem, env(safe-area-inset-top))' }}
       onClick={() => setSearchModalOpen(false)}
       role="dialog"
       aria-modal="true"
       aria-label="Search Celestial Bodies"
     >
       <div
-        className="w-full max-w-xl cosmos-glass rounded-2xl overflow-hidden shadow-2xl"
+        className="w-full max-w-xl cosmos-glass rounded-2xl overflow-hidden shadow-2xl sm:mt-16"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center gap-3 px-4 py-3.5 border-b border-slate-800">
+        <div className="flex items-center gap-3 px-3.5 sm:px-4 py-3 sm:py-3.5 border-b border-slate-800">
           <Search className="w-4 h-4 text-sky-400 shrink-0" />
           <input
             ref={inputRef}
@@ -77,18 +78,18 @@ export function SearchModal() {
             }}
             placeholder={t.nav.searchPlaceholder}
             data-testid="search-modal-input"
-            className="flex-1 bg-transparent text-sm text-white placeholder:text-slate-500 focus:outline-none"
+            className="flex-1 bg-transparent text-base sm:text-sm text-white placeholder:text-slate-500 focus:outline-none"
           />
           <button
             type="button"
             onClick={() => setSearchModalOpen(false)}
-            className="p-1 rounded-lg text-slate-400 hover:text-white"
+            className="p-1.5 rounded-lg text-slate-400 hover:text-white"
           >
             <X className="w-4 h-4" />
           </button>
         </div>
 
-        <div className="max-h-80 overflow-y-auto p-2 space-y-1">
+        <div className="max-h-[52dvh] sm:max-h-80 overflow-y-auto p-2 space-y-1">
           {results.length === 0 ? (
             <p className="py-8 text-center text-xs text-slate-400">{t.nav.noSearchResults}</p>
           ) : (
